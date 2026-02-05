@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rlm-toolkit"
+version = "3.0.0"
+description = "Recursive Language Model toolkit for unlimited context processing"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Brainqub3", email = "info@brainqub3.com"},
+]
+keywords = ["rlm", "llm", "context", "chunking", "recursive", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/Brainqub3/opencode_rlm"
+Repository = "https://github.com/Brainqub3/opencode_rlm"
+Documentation = "https://github.com/Brainqub3/opencode_rlm/blob/main/rlm_toolkit/README.md"
+
+[project.scripts]
+rlm = "rlm_toolkit.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["rlm_toolkit"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/rlm_toolkit",
+    "/tests",
+    "/README.md",
+]
